@@ -1,0 +1,10 @@
+python-telegram-bot>=21,<23
+requests>=2.31
+yt-dlp[default]>=2026.8.19
+yt-dlp-ejs>=0.8.0
+Pillow>=10.0.0
+static-ffmpeg>=2.13
+arabic-reshaper>=3.0.0
+python-bidi>=0.4.2
+pyrogrammod>=2.1.2
+py-tgcalls[pyrogram]>=3.0.0
